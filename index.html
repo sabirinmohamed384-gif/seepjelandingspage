@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seepje Baby Shampoo</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Arial', sans-serif;
+        background: #fefefe;
+        color: #333;
+    }
+
+    /* Memphis-elementen */
+    .memphis-bg {
+        background: linear-gradient(135deg, #ff7eb8 0%, #ffb0d8 50%, #ffd7e9 100%);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .shape {
+        position: absolute;
+        opacity: 0.25;
+    }
+    .circle {
+        width: 140px; height: 140px; border-radius: 50%;
+        background: #fff;
+    }
+    .triangle {
+        width: 0; height: 0;
+        border-left: 70px solid transparent;
+        border-right: 70px solid transparent;
+        border-bottom: 120px solid #8ff0e5;
+    }
+    .zigzag {
+        width: 120px;
+        height: 12px;
+        background: repeating-linear-gradient(
+            45deg,
+            #000,
+            #000 6px,
+            transparent 6px,
+            transparent 12px
+        );
+    }
+
+    /* Hero */
+    .hero {
+        padding: 80px 20px;
+        text-align: center;
+        color: white;
+        position: relative;
+    }
+
+    .hero h1 {
+        font-size: 3em;
+        margin-bottom: 10px;
+    }
+
+    .hero p {
+        font-size: 1.3em;
+        max-width: 450px;
+        margin: 0 auto 30px;
+    }
+
+    .btn {
+        background: #8ff0e5;
+        padding: 15px 30px;
+        border-radius: 30px;
+        color: #000;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 1.1em;
+    }
+
+    /* Sections */
+    .section {
+        padding: 60px 20px;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    .section h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 2em;
+        color: #ff4f9e;
+    }
+
+    .features, .reviews {
+        display: grid;
+        gap: 20px;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    @media(max-width: 700px) {
+        .features, .reviews {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .card {
+        background: #f7fdfc;
+        padding: 20px;
+        border-radius: 20px;
+        border: 2px solid #8ff0e5;
+        box-shadow: 0px 4px 10px #00000015;
+    }
+
+    .price-box {
+        text-align: center;
+        background: #ffe4f3;
+        padding: 30px;
+        border-radius: 20px;
+        border: 2px dashed #ff7eb8;
+        margin-top: 40px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="memphis-bg hero">
+    <!-- Shapes -->
+    <div class="shape circle" style="top: 40px; left: 30px;"></div>
+    <div class="shape triangle" style="bottom: -40px; right: 20px;"></div>
+    <div class="shape zigzag" style="top: 240px; right: 120px;"></div>
+
+    <h1>Seepje Baby Shampoo</h1>
+    <p>Superzacht, natuurlijk en vrolijk – precies wat jouw kleintje verdient.</p>
+    <a class="btn" href="#">Bestel Nu</a>
+</div>
+
+<!-- FEATURES -->
+<div class="section">
+    <h2>Waarom ouders kiezen voor Seepje</h2>
+
+    <div class="features">
+        <div class="card">✔ Hypoallergeen en superzacht</div>
+        <div class="card">✔ Zonder parabenen, SLS/SLES of microplastics</div>
+        <div class="card">✔ Veilig voor baby’s gevoelige huid</div>
+        <div class="card">✔ Speels Memphis ontwerp dat kinderen leuk vinden</div>
+    </div>
+</div>
+
+<!-- DESIGN -->
+<div class="section">
+    <h2>Vrolijk Memphis Design</h2>
+    <p style="text-align:center; max-width:600px; margin:auto;">
+        Het kleurrijke etiket met speelse vormen en het schattige kikkertje brengt een glimlach bij ieder wasmoment.  
+        Het ontwerp past perfect bij de mintgroene fles – vrolijk, modern en helemaal babyproof.
+    </p>
+</div>
+
+<!-- REVIEWS -->
+<div class="section">
+    <h2>Reviews van ouders</h2>
+
+    <div class="reviews">
+        <div class="card">“Eindelijk een shampoo die mijn baby niet irriteert!”</div>
+        <div class="card">“Mijn zoontje is verliefd op het kikkertje 🐸.”</div>
+        <div class="card">“Ruikt heerlijk zacht en spoelt makkelijk uit.”</div>
+        <div class="card">“Zó blij dat het natuurlijk is en toch goed schoonmaakt.”</div>
+    </div>
+</div>
+
+<!-- PRICE BOX -->
+<div class="section price-box">
+    <h2>Bestel vandaag</h2>
+    <p>Zachte verzorging, vrolijk design – alles in één fles.</p>
+    <a class="btn" href="#">Nu Bestellen</a>
+</div>
+
+</body>
+</html>
